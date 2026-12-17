@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GUNA'S WATER SERVICE | Pure Water, Healthy Life</title>
+  <meta name="description" content="GUNA'S WATER SERVICE - Drinking water cans, bottled water and tanker supply.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="landing">
+
+    <header class="navbar">
+      <a href="#" class="logo">
+        <span class="logo-icon">💧</span>
+        <span>GUNA'S <small>WATER SERVICE</small></span>
+      </a>
+      <a href="#order" class="nav-order">ORDER NOW ↗</a>
+    </header>
+
+    <section class="hero">
+
+      <div class="hero-content">
+        <div class="brand-name">GUNA'S WATER SERVICE</div>
+        <div class="tagline">🌿 PURE WATER • PURE LIFE</div>
+
+        <h1>Refresh Your Life<br>With <span>Pure Water.</span></h1>
+
+        <p class="hero-description">
+          Freshness from nature, delivered to your doorstep.
+          Your trusted partner for every water need.
+        </p>
+
+        <div class="service-list">
+          <div class="service">
+            <span>💧</span>
+            <div>
+              
+              <p>Fresh, purified drinking water delivered straight to your doorstep</p>
+            </div>
+          </div>
+
+          <div class="service">
+            <span>🧴</span>
+            <div>
+              
+              <p>Clean and refreshing bottled water for every occasion.</p>
+            </div>
+          </div>
+
+          <div class="service">
+            <span>🚛</span>
+            <div>
+              
+              <p>Reliable bulk water supply for homes, businesses and events.</p>
+            </div>
+          </div>
+        </div>
+
+<div class="product-showcase">
+
+  <div class="product-card">
+    <img src="images/water-can.png" alt="20 Litre Water Can">
+    <h3>20L Water Can</h3>
+    <p>Home Delivery</p>
+  </div>
+
+  <div class="product-card">
+    <img src="images/water-bottles.png" alt="Packaged Water Bottles">
+    <h3>Water Bottles</h3>
+    <p>Multiple Sizes</p>
+  </div>
+
+  <div class="product-card">
+    <img src="images/water-tanker.png" alt="Water Tanker">
+    <h3>Water Tanker</h3>
+    <p>Bulk Supply</p>
+  </div>
+
+</div>
+
+        <div class="trust-line">
+          <span>✓ Quality Water</span>
+          <span>✓ Trusted Service</span>
+          <span>✓ Doorstep Delivery</span>
+        </div>
+      </div>
+
+      <div class="order-area" id="order">
+        <div class="order-card">
+          <div class="form-heading">
+            <span class="form-icon">💦</span>
+            <div>
+              <h2>Customer Order</h2>
+              <p>Place your order with us</p>
+            </div>
+          </div>
+
+          <form id="orderForm"
+                action="https://formsubmit.co/sargunatethymeet@gmail.com"
+                method="POST">
+
+            <input type="hidden" name="_subject" value="New GUNA'S WATER SERVICE Order">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+
+            <div class="form-group">
+              <label for="customerName">Customer Name</label>
+              <input type="text" id="customerName" name="Customer Name"
+                     placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="Customer Email"
+                     placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Contact Number</label>
+              <input type="tel" id="phone" name="Contact Number"
+                     placeholder="Enter mobile number" pattern="[0-9+\-\s]{10,15}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Delivery Address</label>
+              <textarea id="address" name="Delivery Address"
+                        placeholder="Enter complete delivery address" rows="2" required></textarea>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">Water Service</label>
+                <select id="service" name="Water Service" required>
+                  <option value="">Select service</option>
+                  <option>20 Litre Water Can</option>
+                  <option>Water Bottles</option>
+                  <option>Water Tanker</option>
+                  <option>Bulk Water Supply</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" name="Quantity"
+                       placeholder="Quantity" min="1" max="1000" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Requirements (Optional)</label>
+              <textarea id="message" name="Additional Requirements"
+                        placeholder="Any special instructions?" rows="2"></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn">
+              PLACE YOUR ORDER <span>↗</span>
+            </button>
+
+            <p class="form-note">🔒 Your details are used only to process your order.</p>
+          </form>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+        <a href="mailto:sargunatethymeet@gmail.com" class="email-link">
+  ✉ sargunatethymeet@gmail.com
+</a>
+      <p>© 2026 GUNA'S WATER SERVICE. All Rights Reserved.</p>
+      <p>💧 Pure Water • Healthy Life</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
