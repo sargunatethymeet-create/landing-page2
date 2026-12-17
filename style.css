@@ -562,6 +562,7 @@ footer {
 
 /* NATURAL BRIGHT WATERFALL BACKGROUND + CLEAR LETTERS */
 
+
 .landing {
   background:
     linear-gradient(
@@ -570,7 +571,7 @@ footer {
       rgba(0, 25, 35, 0.58) 52%,
       rgba(0, 20, 30, 0.18) 100%
     ),
-    url("images/waterfall-background.png") center center / cover no-repeat !important;
+    url("./images/waterfall-background.png") center center / cover no-repeat !important;
 
   filter: none !important;
 }
